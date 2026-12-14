@@ -1,0 +1,15 @@
+C:\Dev\Projects\TelemetryOps-v1\src\TelemetryConsole\bin\Debug\net10.0\TelemetryConsole.exe
+C:\Dev\Projects\TelemetryOps-v1\src\TelemetryConsole\bin\Debug\net10.0\TelemetryConsole.deps.json
+C:\Dev\Projects\TelemetryOps-v1\src\TelemetryConsole\bin\Debug\net10.0\TelemetryConsole.runtimeconfig.json
+C:\Dev\Projects\TelemetryOps-v1\src\TelemetryConsole\bin\Debug\net10.0\TelemetryConsole.dll
+C:\Dev\Projects\TelemetryOps-v1\src\TelemetryConsole\bin\Debug\net10.0\TelemetryConsole.pdb
+C:\Dev\Projects\TelemetryOps-v1\src\TelemetryConsole\obj\Debug\net10.0\TelemetryConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\Dev\Projects\TelemetryOps-v1\src\TelemetryConsole\obj\Debug\net10.0\TelemetryConsole.AssemblyInfoInputs.cache
+C:\Dev\Projects\TelemetryOps-v1\src\TelemetryConsole\obj\Debug\net10.0\TelemetryConsole.AssemblyInfo.cs
+C:\Dev\Projects\TelemetryOps-v1\src\TelemetryConsole\obj\Debug\net10.0\TelemetryConsole.csproj.CoreCompileInputs.cache
+C:\Dev\Projects\TelemetryOps-v1\src\TelemetryConsole\obj\Debug\net10.0\TelemetryConsole.sourcelink.json
+C:\Dev\Projects\TelemetryOps-v1\src\TelemetryConsole\obj\Debug\net10.0\TelemetryConsole.dll
+C:\Dev\Projects\TelemetryOps-v1\src\TelemetryConsole\obj\Debug\net10.0\refint\TelemetryConsole.dll
+C:\Dev\Projects\TelemetryOps-v1\src\TelemetryConsole\obj\Debug\net10.0\TelemetryConsole.pdb
+C:\Dev\Projects\TelemetryOps-v1\src\TelemetryConsole\obj\Debug\net10.0\TelemetryConsole.genruntimeconfig.cache
+C:\Dev\Projects\TelemetryOps-v1\src\TelemetryConsole\obj\Debug\net10.0\ref\TelemetryConsole.dll
